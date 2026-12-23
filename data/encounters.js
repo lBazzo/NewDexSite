@@ -8036,37 +8036,37 @@ exports.BattleLocationdex = {
                     "maxLvl": 5
                 },
                 {
-                    "species": "tentacool",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "tentacool",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "tentacool",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "tentacool",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "tentacool",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "tentacool",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "tentacool",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 }
@@ -8200,37 +8200,37 @@ exports.BattleLocationdex = {
                     "maxLvl": 5
                 },
                 {
-                    "species": "tentacool",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "tentacool",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "tentacruel",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "tentacool",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "tentacruel",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "tentacool",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "tentacruel",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 }
@@ -8399,37 +8399,37 @@ exports.BattleLocationdex = {
                     "maxLvl": 5
                 },
                 {
-                    "species": "poliwag",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "poliwag",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "poliwhirl",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "poliwag",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "poliwhirl",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "poliwag",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "poliwhirl",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 }
@@ -8598,37 +8598,37 @@ exports.BattleLocationdex = {
                     "maxLvl": 5
                 },
                 {
-                    "species": "poliwag",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "poliwag",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "poliwhirl",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "poliwag",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "poliwhirl",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "poliwag",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "poliwhirl",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 }
@@ -8797,37 +8797,37 @@ exports.BattleLocationdex = {
                     "maxLvl": 5
                 },
                 {
-                    "species": "wimpod",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "frillish",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "frillish",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "frillish",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "frillish",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "tentacool",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "tentacruel",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 }
@@ -8996,37 +8996,37 @@ exports.BattleLocationdex = {
                     "maxLvl": 5
                 },
                 {
-                    "species": "tentacool",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "tentacool",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "tentacruel",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "tentacool",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "tentacruel",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "tentacool",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "tentacruel",
+                    "species": "missingno",
                     "minLvl": 5,
                     "maxLvl": 5
                 }
