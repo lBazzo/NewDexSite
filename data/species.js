@@ -2333,7 +2333,7 @@ exports.BattlePokedex = {
         "heightm": 1.0,
         "weightkg": 12.0,
         "prevo": "Jigglypuff",
-        "evoLevel": 32,
+        "evoLevel": 26,
         "evoType": "level",
         "evoCondition": "",
         "tier": "obtainable"
@@ -3485,7 +3485,7 @@ exports.BattlePokedex = {
         "heightm": 1.2,
         "weightkg": 56.0,
         "prevo": "Primeape",
-        "evoLevel": 0,
+        "evoLevel": 65,
         "evoType": "level",
         "evoCondition": "",
         "tier": "obtainable"
@@ -3839,7 +3839,8 @@ exports.BattlePokedex = {
         "heightm": 1.1,
         "weightkg": 33.9,
         "prevo": "Poliwhirl",
-        "evoType": "trade",
+        "evoItem": "King's Rock",
+        "evoType": "useItem",
         "evoCondition": "",
         "tier": "obtainable"
     },
@@ -4936,7 +4937,8 @@ exports.BattlePokedex = {
             "Slowking-Galar"
         ],
         "prevo": "Slowpoke",
-        "evoType": "trade",
+        "evoItem": "King's Rock",
+        "evoType": "useItem",
         "evoCondition": "",
         "tier": "obtainable"
     },
@@ -5194,7 +5196,7 @@ exports.BattlePokedex = {
         "heightm": 1.2,
         "weightkg": 180.0,
         "prevo": "Magneton",
-        "evoLevel": 0,
+        "evoLevel": 52,
         "evoType": "level",
         "evoCondition": "",
         "tier": "obtainable"
@@ -5904,7 +5906,8 @@ exports.BattlePokedex = {
         "heightm": 1.5,
         "weightkg": 40.5,
         "prevo": "Haunter",
-        "evoType": "trade",
+        "evoItem": "Linking Cord",
+        "evoType": "useItem",
         "evoCondition": "",
         "tier": "obtainable"
     },
@@ -7535,7 +7538,8 @@ exports.BattlePokedex = {
         "heightm": 1.8,
         "weightkg": 152.0,
         "prevo": "Seadra",
-        "evoType": "trade",
+        "evoItem": "Dragon Scale",
+        "evoType": "useItem",
         "evoCondition": "",
         "tier": "obtainable"
     },
@@ -8214,7 +8218,8 @@ exports.BattlePokedex = {
         "heightm": 1.8,
         "weightkg": 138.6,
         "prevo": "Electabuzz",
-        "evoType": "trade",
+        "evoItem": "Electirizer",
+        "evoType": "useItem",
         "evoCondition": "",
         "tier": "obtainable"
     },
@@ -8342,7 +8347,8 @@ exports.BattlePokedex = {
         "heightm": 1.6,
         "weightkg": 68.0,
         "prevo": "Magmar",
-        "evoType": "trade",
+        "evoItem": "Magmarizer",
+        "evoType": "useItem",
         "evoCondition": "",
         "tier": "obtainable"
     },
@@ -9042,8 +9048,8 @@ exports.BattlePokedex = {
         "heightm": 1.0,
         "weightkg": 25.5,
         "prevo": "Eevee",
-        "evoLevel": 0,
-        "evoType": "level",
+        "evoItem": "Leaf Stone",
+        "evoType": "useItem",
         "evoCondition": "",
         "tier": "obtainable"
     },
@@ -9075,15 +9081,16 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Ice Scales",
-            "1": "Slush Rush"
+            "1": "Slush Rush",
+            "H": "Snow Cloak"
         },
         "color": "Blue",
         "name": "Glaceon",
         "heightm": 0.8,
         "weightkg": 25.9,
         "prevo": "Eevee",
-        "evoLevel": 0,
-        "evoType": "level",
+        "evoItem": "Ice Stone",
+        "evoType": "useItem",
         "evoCondition": "",
         "tier": "obtainable"
     },
@@ -9198,7 +9205,8 @@ exports.BattlePokedex = {
         "heightm": 0.6,
         "weightkg": 32.5,
         "prevo": "Porygon",
-        "evoType": "trade",
+        "evoItem": "Upgrade",
+        "evoType": "useItem",
         "evoCondition": "",
         "evos": [
             "Porygon-Z"
@@ -9238,7 +9246,8 @@ exports.BattlePokedex = {
         "heightm": 0.9,
         "weightkg": 34.0,
         "prevo": "Porygon2",
-        "evoType": "trade",
+        "evoItem": "Dubious Disc",
+        "evoType": "useItem",
         "evoCondition": "",
         "tier": "obtainable"
     },
@@ -12458,8 +12467,7 @@ exports.BattlePokedex = {
         "heightm": 1.5,
         "weightkg": 14.0,
         "evos": [
-            "Dudunsparce",
-            "Dudunsparce-Three-Segment"
+            "Dudunsparce"
         ],
         "tier": "obtainable"
     },
@@ -12507,7 +12515,7 @@ exports.BattlePokedex = {
             "Dudunsparce-Three-Segment"
         ],
         "prevo": "Dunsparce",
-        "evoLevel": 0,
+        "evoLevel": 36,
         "evoType": "level",
         "evoCondition": "",
         "tier": "obtainable"
@@ -12549,11 +12557,7 @@ exports.BattlePokedex = {
         "weightkg": 47.4,
         "baseSpecies": "Dudunsparce",
         "forme": "Three-Segment",
-        "prevo": "Dunsparce",
-        "evoLevel": 0,
-        "evoType": "level",
-        "evoCondition": "",
-        "tier": "obtainable"
+        "tier": "unobtainable"
     },
     "gligar": {
         "num": 207,
@@ -12633,8 +12637,8 @@ exports.BattlePokedex = {
         "heightm": 2.0,
         "weightkg": 42.5,
         "prevo": "Gligar",
-        "evoLevel": 0,
-        "evoType": "level",
+        "evoItem": "Razor Fang",
+        "evoType": "useItem",
         "evoCondition": "",
         "tier": "obtainable"
     },
@@ -13022,8 +13026,8 @@ exports.BattlePokedex = {
         "heightm": 1.1,
         "weightkg": 34.0,
         "prevo": "Sneasel",
-        "evoLevel": 0,
-        "evoType": "level",
+        "evoItem": "Razor Claw",
+        "evoType": "useItem",
         "evoCondition": "",
         "tier": "obtainable"
     },
@@ -13241,7 +13245,7 @@ exports.BattlePokedex = {
             "Ursaluna-Bloodmoon"
         ],
         "prevo": "Ursaring",
-        "evoLevel": 60,
+        "evoLevel": 56,
         "evoType": "level",
         "evoCondition": "",
         "tier": "obtainable"
@@ -17773,7 +17777,7 @@ exports.BattlePokedex = {
         "heightm": 14.5,
         "weightkg": 398.0,
         "prevo": "Wailmer",
-        "evoLevel": 32,
+        "evoLevel": 26,
         "evoType": "level",
         "evoCondition": "",
         "tier": "obtainable"
@@ -18958,7 +18962,7 @@ exports.BattlePokedex = {
         "heightm": 6.2,
         "weightkg": 162.0,
         "prevo": "Feebas",
-        "evoLevel": 0,
+        "evoLevel": 30,
         "evoType": "level",
         "evoCondition": "",
         "tier": "obtainable"
@@ -19881,7 +19885,8 @@ exports.BattlePokedex = {
         "heightm": 1.7,
         "weightkg": 27.0,
         "prevo": "Clamperl",
-        "evoType": "trade",
+        "evoItem": "Deep Sea Tooth",
+        "evoType": "useItem",
         "evoCondition": "",
         "tier": "obtainable"
     },
@@ -19923,7 +19928,8 @@ exports.BattlePokedex = {
         "heightm": 1.8,
         "weightkg": 22.6,
         "prevo": "Clamperl",
-        "evoType": "trade",
+        "evoItem": "Deep Sea Scale",
+        "evoType": "useItem",
         "evoCondition": "",
         "tier": "obtainable"
     },
@@ -26454,7 +26460,8 @@ exports.BattlePokedex = {
         "heightm": 1.7,
         "weightkg": 260.0,
         "prevo": "Boldore",
-        "evoType": "trade",
+        "evoItem": "Linking Cord",
+        "evoType": "useItem",
         "evoCondition": "",
         "tier": "obtainable"
     },
@@ -27618,10 +27625,6 @@ exports.BattlePokedex = {
         "weightkg": 18.0,
         "baseSpecies": "Basculin",
         "forme": "White-Striped",
-        "evos": [
-            "Basculegion",
-            "Basculegion-F"
-        ],
         "tier": "unobtainable"
     },
     "basculegion": {
@@ -27668,8 +27671,8 @@ exports.BattlePokedex = {
         "otherFormes": [
             "Basculegion-F"
         ],
-        "prevo": "Basculin-White-Striped",
-        "evoLevel": 0,
+        "prevo": "Basculin",
+        "evoLevel": 48,
         "evoType": "level",
         "evoCondition": "",
         "tier": "obtainable"
@@ -27712,10 +27715,6 @@ exports.BattlePokedex = {
         "weightkg": 110.0,
         "baseSpecies": "Basculegion",
         "forme": "F",
-        "prevo": "Basculin-White-Striped",
-        "evoLevel": 0,
-        "evoType": "level",
-        "evoCondition": "",
         "tier": "unobtainable"
     },
     "sandile": {
@@ -29738,7 +29737,8 @@ exports.BattlePokedex = {
         "heightm": 1.0,
         "weightkg": 33.0,
         "prevo": "Karrablast",
-        "evoType": "trade",
+        "evoItem": "Linking Cord",
+        "evoType": "useItem",
         "evoCondition": "",
         "tier": "obtainable"
     },
@@ -37424,8 +37424,8 @@ exports.BattlePokedex = {
             "Vikavolt-Totem"
         ],
         "prevo": "Charjabug",
-        "evoLevel": 0,
-        "evoType": "level",
+        "evoItem": "Thunder Stone",
+        "evoType": "useItem",
         "evoCondition": "",
         "tier": "obtainable"
     },
@@ -37946,9 +37946,6 @@ exports.BattlePokedex = {
         "weightkg": 9.2,
         "baseSpecies": "Rockruff",
         "forme": "Own-Tempo",
-        "evos": [
-            "Lycanroc-Dusk"
-        ],
         "tier": "unobtainable"
     },
     "lycanroc": {
@@ -38081,11 +38078,10 @@ exports.BattlePokedex = {
         "weightkg": 25.0,
         "baseSpecies": "Lycanroc",
         "forme": "Dusk",
-        "prevo": "Rockruff-Own-Tempo",
+        "prevo": "Rockruff",
         "evoItem": "Dusk Stone",
-        "evoType": "level",
+        "evoType": "useItem",
         "evoCondition": "",
-        "evoLevel": 25,
         "tier": "obtainable"
     },
     "wishiwashi": {
@@ -43237,7 +43233,7 @@ exports.BattlePokedex = {
         "heightm": 1.8,
         "weightkg": 93.0,
         "prevo": "Dipplin",
-        "evoLevel": 0,
+        "evoLevel": 60,
         "evoType": "level",
         "evoCondition": "",
         "tier": "obtainable"
@@ -45659,8 +45655,9 @@ exports.BattlePokedex = {
             "Urshifu-Rapid-Strike"
         ],
         "prevo": "Kubfu",
-        "evoType": "other",
-        "evoCondition": "script trigger",
+        "evoItem": "Scroll of Darkness",
+        "evoType": "useItem",
+        "evoCondition": "",
         "tier": "obtainable"
     },
     "urshifurapidstrike": {
@@ -45701,8 +45698,9 @@ exports.BattlePokedex = {
         "baseSpecies": "Urshifu",
         "forme": "Rapid-Strike",
         "prevo": "Kubfu",
-        "evoType": "other",
-        "evoCondition": "script trigger",
+        "evoItem": "Scroll of Waters",
+        "evoType": "useItem",
+        "evoCondition": "",
         "tier": "obtainable"
     },
     "zarude": {
@@ -49996,9 +49994,6 @@ exports.BattlePokedex = {
         "weightkg": 0.1,
         "baseSpecies": "Gimmighoul",
         "forme": "Roaming",
-        "evos": [
-            "Gholdengo"
-        ],
         "tier": "unobtainable"
     },
     "gholdengo": {
@@ -50033,7 +50028,7 @@ exports.BattlePokedex = {
         "name": "Gholdengo",
         "heightm": 1.2,
         "weightkg": 30.0,
-        "prevo": "Gimmighoul-Roaming",
+        "prevo": "Gimmighoul",
         "evoLevel": 67,
         "evoType": "level",
         "evoCondition": "",

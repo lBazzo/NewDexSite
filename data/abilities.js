@@ -824,7 +824,7 @@ exports.BattleAbilities = {
         "name": "Gale Wings",
         "rating": 1.5,
         "num": 177,
-        "desc": "This Pokemon's Flying-type moves have their priority increased by 1.",
+        "desc": "This Pokemon's Flying-type moves have their priority increased by 1. This effect is active even when the Pokemon is not at full HP.",
         "shortDesc": "This Pokemon's Flying-type moves have their priority increased by 1."
     },
     "galvanize": {
@@ -1240,8 +1240,8 @@ exports.BattleAbilities = {
         "name": "Leaf Guard",
         "rating": 0.5,
         "num": 102,
-        "desc": "If Sunny Day is active, this Pokemon cannot become affected by a non-volatile status condition or Yawn, and Rest will fail for it. This effect is prevented if this Pokemon is holding a Utility Umbrella.",
-        "shortDesc": "If Sunny Day is active, this Pokemon cannot be statused and Rest will fail for it."
+        "desc": "This Pokemon cannot be struck by a critical hit. If Sunny Day is active, this Pokemon cannot become affected by a non-volatile status condition or Yawn, and Rest will fail for it. This effect is prevented if this Pokemon is holding a Utility Umbrella.",
+        "shortDesc": "If Sunny Day is active, this Pokemon cannot be statused. Cannot be crit."
     },
     "levitate": {
         "flags": {
@@ -1361,8 +1361,8 @@ exports.BattleAbilities = {
         "name": "Magma Armor",
         "rating": 0.5,
         "num": 40,
-        "desc": "This Pokemon cannot be frozen. Gaining this Ability while frozen cures it.",
-        "shortDesc": "This Pokemon cannot be frozen. Gaining this Ability while frozen cures it."
+        "desc": "This Pokemon cannot be frozen. Gaining this Ability while frozen cures it. This Pokemon cannot be struck by a critical hit.",
+        "shortDesc": "This Pokemon cannot be frozen. Cannot be crit."
     },
     "magnetpull": {
         "flags": {},
@@ -3133,8 +3133,8 @@ exports.BattleAbilities = {
         "name": "Nocturnal",
         "rating": 1,
         "num": 311,
-        "desc": "If a Pokemon uses a Dark- or Fairy-type attack against this Pokemon, that Pokemon's offensive stat is halved when calculating the damage to this Pokemon. This Pokemon's moon-based* moves have their effectiveness multiplied by 1.5. (*Moon-based moves includes Moonblast, Blood Moon, Moongeist Beam and Moonlight.)",
-        "shortDesc": "Halves damage taken from Dark- or Fairy-type attacks. Boosts moon-based move effectiveness by 50%."
+        "desc": "If a Pokemon uses a Dark or Fairy-type attack against this Pokemon, that Pokemon's offensive stat is halved when calculating the damage to this Pokemon. This Pokemon's moon-based* moves have their effectiveness multiplied by 1.5. (*Moon-based moves includes Moonblast, Blood Moon, Moongeist Beam and Moonlight.)",
+        "shortDesc": "Halves damage taken from Dark or Fairy-type attacks. Boosts moon-based move effectiveness by 50%."
     },
     "flowerblock": {
         "flags": {},
@@ -3165,8 +3165,8 @@ exports.BattleAbilities = {
         "name": "Skitter Speed",
         "rating": 1,
         "num": 311,
-        "desc": "This Pokemon's Bug- and Poison-type moves have their priority increased by 1.",
-        "shortDesc": "This Pokemon's Bug- and Poison-type moves have their priority increased by 1."
+        "desc": "This Pokemon's Bug and Poison-type moves have their priority increased by 1. This effect is active even when the Pokemon is not at full HP.",
+        "shortDesc": "This Pokemon's Bug and Poison-type moves have their priority increased by 1."
     },
     "slippery": {
         "flags": {},

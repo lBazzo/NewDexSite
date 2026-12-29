@@ -692,7 +692,7 @@ var PokedexPokemonPanel = PokedexResultPanel.extend({
 					buf += '<li class="resultheader"><h3>Surfing</h3></li>';
 					break;
 				case 'C':
-					buf += '<li class="resultheader"><h3>Rock Smash</h3></li>';
+					buf += '<li class="resultheader"><h3>Rock Smash/Headbutt</h3></li>';
 					break;
 				case 'O':
 					buf += '<li class="resultheader"><h3>Old Rod</h3></li>';

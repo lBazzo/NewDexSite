@@ -144,7 +144,7 @@ var PokedexEncountersPanel = PokedexResultPanel.extend({
 			case 'W':
 				return '<h3>Surfing</h3>';
 			case 'R':
-				return '<h3>Rock Smash</h3>';
+				return '<h3>Rock Smash/Headbutt</h3>';
             case 'S':
 				return '<h3>Super Rod</h3>';
 			}

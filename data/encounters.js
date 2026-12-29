@@ -227,7 +227,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 5
                 },
                 {
-                    "species": "fomantis",
+                    "species": "sunkern",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
@@ -237,7 +237,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 5
                 },
                 {
-                    "species": "sunkern",
+                    "species": "lotad",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
@@ -267,7 +267,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 5
                 },
                 {
-                    "species": "lotad",
+                    "species": "shroomish",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
@@ -1688,7 +1688,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 5
                 },
                 {
-                    "species": "sunkern",
+                    "species": "fomantis",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
@@ -1703,7 +1703,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 5
                 },
                 {
-                    "species": "fomantis",
+                    "species": "sunkern",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
@@ -2588,36 +2588,7 @@ exports.BattleLocationdex = {
                 }
             ]
         },
-        "rock": {
-            "baseRate": 180,
-            "encs": [
-                {
-                    "species": "missingno",
-                    "minLvl": 10,
-                    "maxLvl": 10
-                },
-                {
-                    "species": "missingno",
-                    "minLvl": 10,
-                    "maxLvl": 10
-                },
-                {
-                    "species": "missingno",
-                    "minLvl": 10,
-                    "maxLvl": 10
-                },
-                {
-                    "species": "missingno",
-                    "minLvl": 10,
-                    "maxLvl": 10
-                },
-                {
-                    "species": "missingno",
-                    "minLvl": 10,
-                    "maxLvl": 10
-                }
-            ]
-        },
+        "rock": {},
         "fish": {
             "baseRate": 30,
             "encs": [
@@ -4567,7 +4538,7 @@ exports.BattleLocationdex = {
             "baseRate": 10,
             "encs": [
                 {
-                    "species": "druddigon",
+                    "species": "chespin",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
@@ -4577,7 +4548,7 @@ exports.BattleLocationdex = {
                     "maxLvl": 5
                 },
                 {
-                    "species": "farfetchdgalar",
+                    "species": "glimmet",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
@@ -4592,12 +4563,12 @@ exports.BattleLocationdex = {
                     "maxLvl": 5
                 },
                 {
-                    "species": "zorua",
+                    "species": "wimpod",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
                 {
-                    "species": "sandshrewalola",
+                    "species": "fennekin",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
@@ -11592,7 +11563,7 @@ exports.BattleLocationdex = {
             "baseRate": 20,
             "encs": [
                 {
-                    "species": "chespin",
+                    "species": "chimchar",
                     "minLvl": 5,
                     "maxLvl": 5
                 },
