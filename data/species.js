@@ -2146,7 +2146,7 @@ exports.BattlePokedex = {
         "abilities": {
             "0": "Pixilate",
             "1": "Slush Rush",
-            "H": "Snow Cloak"
+            "H": "Snow Warning"
         },
         "color": "Blue",
         "name": "Vulpix-Alola",
@@ -2192,7 +2192,7 @@ exports.BattlePokedex = {
         "abilities": {
             "0": "Pixilate",
             "1": "Slush Rush",
-            "H": "Snow Cloak"
+            "H": "Snow Warning"
         },
         "color": "Blue",
         "name": "Ninetales-Alola",
@@ -8628,7 +8628,7 @@ exports.BattlePokedex = {
         "abilities": {
             "0": "Intimidate",
             "1": "Dragon Heritage",
-            "H": "Moxie"
+            "H": "Wind Rider"
         },
         "color": "Blue",
         "name": "Gyarados",
@@ -13990,7 +13990,7 @@ exports.BattlePokedex = {
         "abilities": {
             "0": "Sturdy",
             "1": "Rough Skin",
-            "H": "Sand Veil"
+            "H": "Dry Skin"
         },
         "color": "Blue",
         "name": "Phanpy",
@@ -14031,7 +14031,7 @@ exports.BattlePokedex = {
         "abilities": {
             "0": "Sturdy",
             "1": "Rough Skin",
-            "H": "Sand Veil"
+            "H": "Dry Skin"
         },
         "color": "Gray",
         "name": "Donphan",
@@ -17267,6 +17267,7 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Plus",
+            "1": "Transistor",
             "H": "Lightning Rod"
         },
         "color": "Yellow",
@@ -24246,7 +24247,9 @@ exports.BattlePokedex = {
         "expYield": 240,
         "gender": "N",
         "abilities": {
-            "0": "Hydration"
+            "0": "Power Spot",
+            "1": "Filter",
+            "H": "Clear Body"
         },
         "color": "Blue",
         "name": "Phione",
@@ -24279,7 +24282,9 @@ exports.BattlePokedex = {
         "expYield": 300,
         "gender": "N",
         "abilities": {
-            "0": "Hydration"
+            "0": "Power Spot",
+            "1": "Filter",
+            "H": "Hydration"
         },
         "color": "Blue",
         "name": "Manaphy",
@@ -30801,6 +30806,7 @@ exports.BattlePokedex = {
         "gender": "N",
         "abilities": {
             "0": "Levitate",
+            "1": "Snow Cloak",
             "H": "Perish Body"
         },
         "color": "Blue",
@@ -48099,7 +48105,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Mycelium Might"
+            "0": "Mycelium Might",
+            "1": "Dazzling"
         },
         "color": "Yellow",
         "name": "Toedscool",
@@ -48140,7 +48147,8 @@ exports.BattlePokedex = {
             "F": 0.5
         },
         "abilities": {
-            "0": "Mycelium Might"
+            "0": "Mycelium Might",
+            "1": "Dazzling"
         },
         "color": "Black",
         "name": "Toedscruel",
