@@ -9122,8 +9122,8 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Pixilate",
-            "1": "Serene Grace",
-            "H": "Cute Charm"
+            "1": "Rattled",
+            "H": "Mind Game"
         },
         "color": "Pink",
         "name": "Sylveon",
@@ -10007,7 +10007,7 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Filter",
-            "1": "Triage",
+            "1": "Magic Guard",
             "H": "Overgrow"
         },
         "color": "Green",
@@ -10049,7 +10049,7 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Filter",
-            "1": "Triage",
+            "1": "Magic Guard",
             "H": "Overgrow"
         },
         "color": "Green",
@@ -10096,7 +10096,7 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Filter",
-            "1": "Triage",
+            "1": "Magic Guard",
             "H": "Overgrow"
         },
         "color": "Green",
@@ -12711,7 +12711,8 @@ exports.BattlePokedex = {
         },
         "abilities": {
             "0": "Fluffy",
-            "1": "Intimidate"
+            "1": "Intimidate",
+            "H": "Rattled"
         },
         "color": "Purple",
         "name": "Granbull",

@@ -26111,6 +26111,9 @@ exports.BattleLearnsets = {
             "bulldoze": [
                 "T"
             ],
+            "faketears": [
+                "T"
+            ],
             "healpulse": [
                 "T"
             ],
@@ -26262,6 +26265,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "bulldoze": [
+                "T"
+            ],
+            "faketears": [
                 "T"
             ],
             "healpulse": [
@@ -26483,6 +26489,9 @@ exports.BattleLearnsets = {
                 "T"
             ],
             "bulldoze": [
+                "T"
+            ],
+            "faketears": [
                 "T"
             ],
             "healpulse": [
@@ -70225,7 +70234,8 @@ exports.BattleLearnsets = {
                 "L19"
             ],
             "aquacutter": [
-                "L26"
+                "L26",
+                "T"
             ],
             "psychicfangs": [
                 "L32",
@@ -70345,7 +70355,8 @@ exports.BattleLearnsets = {
                 "L19"
             ],
             "aquacutter": [
-                "L26"
+                "L26",
+                "T"
             ],
             "psychicfangs": [
                 "L32",
@@ -70471,7 +70482,8 @@ exports.BattleLearnsets = {
                 "L19"
             ],
             "aquacutter": [
-                "L26"
+                "L26",
+                "T"
             ],
             "psychicfangs": [
                 "L32",
@@ -70627,7 +70639,8 @@ exports.BattleLearnsets = {
                 "L19"
             ],
             "aquacutter": [
-                "L26"
+                "L26",
+                "T"
             ],
             "psychicfangs": [
                 "L32",
@@ -77020,7 +77033,6 @@ exports.BattleLearnsets = {
             ],
             "earthquake": [
                 "L48",
-                "L56",
                 "M"
             ],
             "suckerpunch": [
